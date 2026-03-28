@@ -1,6 +1,6 @@
 PRIVATE_KEY=(KHOÁ RIÊNG TƯ CỦA VÍ)
 OWNER_ADDRESS=(Địa chỉ ví nhận quyền sở hữu contract)
 ISSUER_ADDRESS=(Địa chỉ ví/contract được ủy quyền phát hành chứng nhận)
-# Nếu tự deploy không dùng nhiều server để OWNER_ADDRESS
+
 RPC_URL=https://mainnet.infura.io/v3/... (URL RPC của mạng chính Ethereum)
 SEPOLIA_RPC_URL=https://sepolia.infura.io/v3/... (URL RPC của mạng thử nghiệm Sepolia)

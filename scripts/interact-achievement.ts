@@ -171,7 +171,7 @@ const ABI = [
 // CONTRACT_ADDRESS — Địa chỉ contract đã deploy trên blockchain
 // ⚠️  PHẢI cập nhật đúng địa chỉ trước khi chạy
 // Nếu sai → ethers gửi transaction đến contract không đúng → mất gas
-const CONTRACT_ADDRESS = "0x5FB42fE0D3982ae26FA34CDc35F94Cb51304d6c3";
+const CONTRACT_ADDRESS = "____";
 
 // CERT_TYPES — Mapping từ index → tên hiển thị
 // CertType enum: THE_GRIND=0, UNBROKEN=1, VOYAGE_COMPLETE=2
