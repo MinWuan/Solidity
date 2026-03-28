@@ -62,7 +62,7 @@ Tạo file `.env` trong thư mục gốc của dự án và thêm các biến m�
 
 ```env
 # Private Key của ví (QUAN TRỌNG: Không chia sẻ với ai!)
-SEPOLIA_PRIVATE_KEY=your_private_key_here
+PRIVATE_KEY=your_private_key_here
 
 # RPC URL của các mạng
 SEPOLIA_RPC_URL=https://eth-sepolia.g.alchemy.com/v2/your_api_key

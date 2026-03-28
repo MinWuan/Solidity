@@ -10,10 +10,19 @@ export default defineConfig({
     profiles: {
       default: {
         version: "0.8.28",
+        settings: {
+          viaIR: true,
+          optimizer: {
+            enabled: true,
+            runs: 200,
+          },
+        },
       },
+      //npx hardhat compile --build-profile production
       production: {
         version: "0.8.28",
         settings: {
+          viaIR: true,// Bật IR để tối ưu code tốt hơn, đặc biệt với các contract phức tạp
           optimizer: {
             enabled: true,
             runs: 200,
@@ -35,20 +44,22 @@ export default defineConfig({
       type: "http",
       chainType: "l1",
       url: "https://evm-t3.cronos.org", // RPC mặc định của Cronos Testnet
-      accounts: [process.env.SEPOLIA_PRIVATE_KEY || ""], // Dùng chung Private Key cũ được
+      accounts: [process.env.PRIVATE_KEY || ""], // Dùng chung Private Key cũ được
       //npx hardhat compile
+      //npx hardhat verify --network cronosTestnet 0x6fa51D88D0B709B83515dbe41B52919622E49199 10
+
       //npx hardhat ignition deploy ./ignition/modules/Lock.ts --network cronosTestnet
     },
     sepolia: {
       type: "http",
       chainType: "l1",
       // url: configVariable("SEPOLIA_RPC_URL"),
-      // accounts: [configVariable("SEPOLIA_PRIVATE_KEY")],
+      // accounts: [configVariable("PRIVATE_KEY")],
       url: process.env.SEPOLIA_RPC_URL || "",
-      accounts: process.env.SEPOLIA_PRIVATE_KEY
-        ? [process.env.SEPOLIA_PRIVATE_KEY]
+      accounts: process.env.PRIVATE_KEY
+        ? [process.env.PRIVATE_KEY]
         : [],
-        // npx hardhat ignition deploy ./ignition/modules/Lock.ts --network sepolia
+      // npx hardhat ignition deploy ./ignition/modules/Lock.ts --network sepolia
     },
   },
 });
